@@ -6,6 +6,6 @@
 
 There are 3 levels of users:
 
-* Admin is the amdinistrator of the platform
+* Admin
 * Rédacteur
 * Editeur
